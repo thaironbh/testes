@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace SapB1OinvTesteAddon
+namespace SilTMSComplemento
 {
     internal static class Program
     {
@@ -15,7 +15,7 @@ namespace SapB1OinvTesteAddon
                 ? args[0]
                 : DevelopmentConnectionString;
 
-            Logger.Info("Iniciando SapB1OinvTesteAddon (x64 / SAP B1 10.0 HANA Lightweight)...");
+            Logger.Info("Iniciando SilTMSComplemento (x64 / SAP B1 10.0 HANA Lightweight)...");
             using (var engine = new AddonEngine())
             {
                 try
@@ -26,7 +26,7 @@ namespace SapB1OinvTesteAddon
                 }
                 catch (Exception ex)
                 {
-                    Logger.Error("Erro fatal na inicialização do add-on.", ex);
+                    Logger.Error("Erro fatal na inicialização do SilTMSComplemento.", ex);
                     return 1;
                 }
             }

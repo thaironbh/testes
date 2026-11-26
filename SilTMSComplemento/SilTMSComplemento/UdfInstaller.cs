@@ -4,7 +4,7 @@ using System.Runtime.InteropServices;
 using SAPbobsCOM;
 using SAPbouiCOM;
 
-namespace SapB1OinvTesteAddon
+namespace SilTMSComplemento
 {
     internal static class UdfInstaller
     {
@@ -21,16 +21,16 @@ namespace SapB1OinvTesteAddon
             if (UdfExists(diCompany, TargetTableName, FieldName))
             {
                 Logger.Info($"UDF U_{FieldName} já existe na tabela {TargetTableName}.");
-                SetStatusBar(uiApp, $"Add-on OINV Teste: campo U_{FieldName} já existe em {TargetTableName}.", BoStatusBarMessageType.smt_Success);
+                SetStatusBar(uiApp, $"SilTMSComplemento: campo U_{FieldName} já existe em {TargetTableName}.", BoStatusBarMessageType.smt_Success);
                 return false;
             }
 
             ForceComCleanup();
-            SetStatusBar(uiApp, $"Add-on OINV Teste: criando campo U_{FieldName} em {TargetTableName}...", BoStatusBarMessageType.smt_Warning);
+            SetStatusBar(uiApp, $"SilTMSComplemento: criando campo U_{FieldName} em {TargetTableName}...", BoStatusBarMessageType.smt_Warning);
             CreateAlphaUdf(diCompany, TargetTableName, FieldName, FieldDescription, FieldEditSize);
 
             Logger.Info($"UDF U_{FieldName} criado com sucesso na tabela {TargetTableName}.");
-            SetStatusBar(uiApp, $"Add-on OINV Teste: campo U_{FieldName} criado com sucesso em {TargetTableName}.", BoStatusBarMessageType.smt_Success);
+            SetStatusBar(uiApp, $"SilTMSComplemento: campo U_{FieldName} criado com sucesso em {TargetTableName}.", BoStatusBarMessageType.smt_Success);
             return true;
         }
 

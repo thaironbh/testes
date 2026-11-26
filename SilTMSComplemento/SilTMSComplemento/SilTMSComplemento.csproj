@@ -12,13 +12,13 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
     <OutputPath>bin\$(Platform)\$(Configuration)\</OutputPath>
-    <AssemblyName>SapB1OinvTesteAddon</AssemblyName>
-    <RootNamespace>SapB1OinvTesteAddon</RootNamespace>
+    <AssemblyName>SilTMSComplemento</AssemblyName>
+    <RootNamespace>SilTMSComplemento</RootNamespace>
     <Version>1.0.0.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <FileVersion>1.0.0.0</FileVersion>
-    <Company>Custom</Company>
-    <Product>SAP B1 OINV UDF Teste Add-On (HANA x64 Lightweight)</Product>
+    <Company>SilTMS</Company>
+    <Product>SilTMSComplemento - SAP B1 HANA x64 Lightweight Add-On</Product>
   </PropertyGroup>
 
   <PropertyGroup>

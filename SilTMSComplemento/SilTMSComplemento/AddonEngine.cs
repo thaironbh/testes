@@ -4,7 +4,7 @@ using System.Windows.Forms;
 using SAPbobsCOM;
 using SAPbouiCOM;
 
-namespace SapB1OinvTesteAddon
+namespace SilTMSComplemento
 {
     internal sealed class AddonEngine : IDisposable
     {
@@ -88,7 +88,7 @@ namespace SapB1OinvTesteAddon
             catch (Exception ex)
             {
                 Logger.Error("Erro ao verificar/criar UDF U_teste na OINV.", ex);
-                try { _uiApp.StatusBar.SetText($"Add-on OINV Teste: erro ao criar U_teste (veja {Logger.FilePath}).", BoMessageTime.bmt_Medium, BoStatusBarMessageType.smt_Error); }
+                try { _uiApp.StatusBar.SetText($"SilTMSComplemento: erro ao criar U_teste (veja {Logger.FilePath}).", BoMessageTime.bmt_Medium, BoStatusBarMessageType.smt_Error); }
                 catch { }
             }
         }

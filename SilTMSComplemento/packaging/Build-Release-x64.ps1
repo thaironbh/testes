@@ -8,8 +8,8 @@ param(
 
 $ErrorActionPreference = "Stop"
 $repoRoot = Split-Path -Parent $PSScriptRoot
-$projectPath = Join-Path $repoRoot "SapB1OinvTesteAddon\SapB1OinvTesteAddon.csproj"
-$releaseDir = Join-Path $repoRoot "SapB1OinvTesteAddon\bin\x64\Release"
+$projectPath = Join-Path $repoRoot "SilTMSComplemento\SilTMSComplemento.csproj"
+$releaseDir = Join-Path $repoRoot "SilTMSComplemento\bin\x64\Release"
 $stagingDir = Join-Path $repoRoot "dist\x64"
 
 $vswhere = Join-Path ${env:ProgramFiles(x86)} "Microsoft Visual Studio\Installer\vswhere.exe"
@@ -30,7 +30,7 @@ if ($LASTEXITCODE -ne 0) { throw "Falha na compilacao MSBuild ($LASTEXITCODE)." 
 
 if (Test-Path $stagingDir) { Remove-Item -Recurse -Force $stagingDir }
 New-Item -ItemType Directory -Path $stagingDir | Out-Null
-@("SapB1OinvTesteAddon.exe","SapB1OinvTesteAddon.exe.config","Interop.SAPbouiCOM.dll","Interop.SAPbobsCOM.dll") | ForEach-Object {
+@("SilTMSComplemento.exe","SilTMSComplemento.exe.config","Interop.SAPbouiCOM.dll","Interop.SAPbobsCOM.dll") | ForEach-Object {
     $src = Join-Path $releaseDir $_
     if (Test-Path $src) { Copy-Item $src -Destination $stagingDir }
 }

@@ -2,14 +2,14 @@
 using System.IO;
 using System.Text;
 
-namespace SapB1OinvTesteAddon
+namespace SilTMSComplemento
 {
     internal static class Logger
     {
         private static readonly object SyncLock = new object();
         private static readonly string LogDirectory = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-            "SapB1OinvTesteAddon");
+            "SilTMSComplemento");
         private static readonly string LogFilePath = Path.Combine(LogDirectory, "addon.log");
 
         public static string FilePath => LogFilePath;
